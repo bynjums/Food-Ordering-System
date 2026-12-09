@@ -15,12 +15,9 @@ public class OrderingApp {
         new Drink("D05", "Mango Shake",        75.00, 7)
     };
 
-  
     static Scanner sc = new Scanner(System.in);
-
     public static void main(String[] args) {
         int choice;
-      
         do {
             System.out.println();
             System.out.println("      CANTEEN ORDERING SYSTEM      ");
@@ -40,9 +37,6 @@ public class OrderingApp {
                 default:
                     System.out.println("Invalid menu number. Please choose 1, 2 or 0.");
             }
-          
         } while (choice != 0);
     }
-
-  
 }
